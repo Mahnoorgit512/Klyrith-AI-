@@ -1,0 +1,38 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Frontend
+node_modules/
+dist/
+build/
+coverage/
+
+# Database and vector storage
+qdrant_storage/
+*.dump
+*.sql.gz
+
+# Uploaded documents and generated data
+uploads/
+storage/
+data/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
